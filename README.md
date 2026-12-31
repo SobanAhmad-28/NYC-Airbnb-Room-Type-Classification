@@ -1,6 +1,6 @@
 # NYC Airbnb Room Type Classification
 
-Predicting the `room_type` of a New York City Airbnb listing — **Entire home/apt**, **Private room**, or **Shared room** — from listing attributes such as price, location, availability, and review activity.
+Predicting the `room_type` of a New York City Airbnb listing — **Entire home/apt**, **Private room**, or **Shared room** — from listing attributes such as price, location, availability, and review activity. A model like this is useful as a data-quality check: when the predicted room type strongly disagrees with the listed one, the listing may be mislabelled.
 
 ## Dataset
 
@@ -32,11 +32,14 @@ Cross-validation macro F1 on the training set:
 
 | Model | Accuracy | Macro F1 |
 |---|---|---|
+| Dummy baseline (majority class) | 0.520 | 0.228 |
 | Logistic Regression | 0.663 | 0.526 |
-| Decision Tree | 0.784 | 0.650 |
+| Decision Tree | 0.785 | 0.655 |
 | Gradient Boosting | 0.850 | 0.707 |
-| Random Forest | 0.852 | 0.737 |
+| Random Forest | 0.853 | 0.716 |
 | Random Forest (Optuna-tuned) | — | 0.744 |
+
+Feature importance (grouped) shows price drives the model most (about 40% of total importance), followed by location — latitude (0.100), neighbourhood (0.099), and longitude (0.093).
 
 Best Optuna parameters: `n_estimators=400`, `max_depth=22`, `min_samples_split=9`, `min_samples_leaf=1`, `max_features=0.5`, `class_weight='balanced_subsample'`.
 
@@ -67,4 +70,5 @@ Python · pandas · NumPy · scikit-learn · Optuna · Matplotlib · Seaborn · 
 
 - Shared room recall (0.44) is limited by the small class size; more shared-room data or a stronger imbalance strategy (for example, class-specific threshold tuning) is the main next step.
 - Listings from the same host can appear in both train and test sets; a group-based split by host would give a stricter estimate.
+- The outlier caps for `price` and `minimum_nights` were calculated on the full dataset before the split. The effect is small, but a stricter setup would learn the caps from training data only, inside the pipeline.
 - One-hot encoding 221 neighbourhoods makes training slow; frequency or target encoding could speed it up.
