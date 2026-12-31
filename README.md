@@ -25,6 +25,7 @@ Because of this imbalance, models are compared and tuned on **macro F1**, not ac
 5. **Model comparison** — Logistic Regression, Decision Tree, Random Forest, and Gradient Boosting, each evaluated with 3-fold cross-validation on the training set.
 6. **Tuning** — the best model (Random Forest) tuned with [Optuna](https://optuna.org/) using the TPE sampler, 20 trials, optimizing macro F1.
 7. **Final evaluation** — classification report and confusion matrix on the held-out test set, then the full pipeline saved with `joblib`.
+8. **Challenger check** — XGBoost tried with the same preprocessor; it matched Random Forest on CV but scored lower on test macro F1, so Random Forest stayed the final model.
 
 ## Results
 
@@ -38,6 +39,7 @@ Cross-validation macro F1 on the training set:
 | Gradient Boosting | 0.850 | 0.707 |
 | Random Forest | 0.853 | 0.716 |
 | Random Forest (Optuna-tuned) | — | 0.744 |
+| XGBoost | — | 0.7439 |
 
 Feature importance (grouped) shows price drives the model most (about 40% of total importance), followed by location — latitude (0.100), neighbourhood (0.099), and longitude (0.093).
 
@@ -50,6 +52,8 @@ Best Optuna parameters: `n_estimators=400`, `max_depth=22`, `min_samples_split=9
 | Entire home/apt | 0.88 | 0.89 | 0.88 | 5,082 |
 | Private room | 0.85 | 0.86 | 0.85 | 4,465 |
 | Shared room | 0.75 | 0.44 | 0.55 | 232 |
+
+XGBoost was also tried with the same preprocessor and balanced sample weights: CV macro F1 0.7439, test accuracy 0.8639, test macro F1 0.7555. It caught more shared rooms (recall 0.53 vs 0.44) but with much lower precision (0.51 vs 0.75), so the tuned Random Forest stayed the final model.
 
 Most errors are between Entire home/apt and Private room (1,170 listings confused between the two), because their price and location overlap. Shared room is the weak class — with only 2.4% of the data, the model catches 101 of 232 shared rooms and predicts most of the rest as Private room.
 
@@ -64,7 +68,7 @@ The notebook downloads the dataset automatically with `kagglehub`, so no manual 
 
 ## Tech Stack
 
-Python · pandas · NumPy · scikit-learn · Optuna · Matplotlib · Seaborn · joblib
+Python · pandas · NumPy · scikit-learn · Optuna · XGBoost · Matplotlib · Seaborn · joblib
 
 ## Limitations and Next Steps
 
