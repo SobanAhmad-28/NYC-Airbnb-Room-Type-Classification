@@ -1,0 +1,11 @@
+{
+  "model_version": "1.0.0",
+  "algorithm": "RandomForestClassifier (200 trees, deployment variant)",
+  "test_accuracy": 0.8641,
+  "test_macro_f1": 0.7662,
+  "classes": [
+    "Entire home/apt",
+    "Private room",
+    "Shared room"
+  ]
+}

@@ -1,0 +1,1338 @@
+{
+ "Bronx": {
+  "Allerton": {
+   "latitude": 40.86686,
+   "longitude": -73.85996,
+   "median_price": 66.5,
+   "listings": 42
+  },
+  "Baychester": {
+   "latitude": 40.87223,
+   "longitude": -73.84301,
+   "median_price": 75.0,
+   "listings": 7
+  },
+  "Belmont": {
+   "latitude": 40.85471,
+   "longitude": -73.88593,
+   "median_price": 52.5,
+   "listings": 24
+  },
+  "Bronxdale": {
+   "latitude": 40.85464,
+   "longitude": -73.86633,
+   "median_price": 50.0,
+   "listings": 19
+  },
+  "Castle Hill": {
+   "latitude": 40.81576,
+   "longitude": -73.84669,
+   "median_price": 39.0,
+   "listings": 9
+  },
+  "City Island": {
+   "latitude": 40.84922,
+   "longitude": -73.78777,
+   "median_price": 97.5,
+   "listings": 18
+  },
+  "Claremont Village": {
+   "latitude": 40.8391,
+   "longitude": -73.91049,
+   "median_price": 68.5,
+   "listings": 28
+  },
+  "Clason Point": {
+   "latitude": 40.81225,
+   "longitude": -73.85371,
+   "median_price": 80.0,
+   "listings": 21
+  },
+  "Co-op City": {
+   "latitude": 40.86481,
+   "longitude": -73.82324,
+   "median_price": 77.5,
+   "listings": 2
+  },
+  "Concourse": {
+   "latitude": 40.82734,
+   "longitude": -73.92542,
+   "median_price": 81.0,
+   "listings": 50
+  },
+  "Concourse Village": {
+   "latitude": 40.83062,
+   "longitude": -73.91836,
+   "median_price": 65.0,
+   "listings": 32
+  },
+  "East Morrisania": {
+   "latitude": 40.83134,
+   "longitude": -73.88768,
+   "median_price": 72.5,
+   "listings": 10
+  },
+  "Eastchester": {
+   "latitude": 40.88057,
+   "longitude": -73.83456,
+   "median_price": 75.0,
+   "listings": 13
+  },
+  "Edenwald": {
+   "latitude": 40.88805,
+   "longitude": -73.83517,
+   "median_price": 75.0,
+   "listings": 13
+  },
+  "Fieldston": {
+   "latitude": 40.8915,
+   "longitude": -73.90177,
+   "median_price": 67.0,
+   "listings": 12
+  },
+  "Fordham": {
+   "latitude": 40.86355,
+   "longitude": -73.8934,
+   "median_price": 60.0,
+   "listings": 63
+  },
+  "Highbridge": {
+   "latitude": 40.83454,
+   "longitude": -73.92779,
+   "median_price": 70.0,
+   "listings": 27
+  },
+  "Hunts Point": {
+   "latitude": 40.8141,
+   "longitude": -73.88834,
+   "median_price": 40.0,
+   "listings": 18
+  },
+  "Kingsbridge": {
+   "latitude": 40.87898,
+   "longitude": -73.90156,
+   "median_price": 70.0,
+   "listings": 70
+  },
+  "Longwood": {
+   "latitude": 40.82156,
+   "longitude": -73.90297,
+   "median_price": 75.0,
+   "listings": 62
+  },
+  "Melrose": {
+   "latitude": 40.82241,
+   "longitude": -73.91587,
+   "median_price": 74.5,
+   "listings": 10
+  },
+  "Morris Heights": {
+   "latitude": 40.84862,
+   "longitude": -73.91641,
+   "median_price": 51.0,
+   "listings": 17
+  },
+  "Morris Park": {
+   "latitude": 40.85322,
+   "longitude": -73.85585,
+   "median_price": 60.0,
+   "listings": 15
+  },
+  "Morrisania": {
+   "latitude": 40.82855,
+   "longitude": -73.90769,
+   "median_price": 73.5,
+   "listings": 18
+  },
+  "Mott Haven": {
+   "latitude": 40.81085,
+   "longitude": -73.92037,
+   "median_price": 74.0,
+   "listings": 60
+  },
+  "Mount Eden": {
+   "latitude": 40.84141,
+   "longitude": -73.9155,
+   "median_price": 45.5,
+   "listings": 6
+  },
+  "Mount Hope": {
+   "latitude": 40.84851,
+   "longitude": -73.90442,
+   "median_price": 60.0,
+   "listings": 20
+  },
+  "North Riverdale": {
+   "latitude": 40.90769,
+   "longitude": -73.89776,
+   "median_price": 65.0,
+   "listings": 10
+  },
+  "Norwood": {
+   "latitude": 40.87491,
+   "longitude": -73.8797,
+   "median_price": 58.0,
+   "listings": 31
+  },
+  "Olinville": {
+   "latitude": 40.88446,
+   "longitude": -73.86472,
+   "median_price": 53.0,
+   "listings": 4
+  },
+  "Parkchester": {
+   "latitude": 40.83645,
+   "longitude": -73.85954,
+   "median_price": 55.0,
+   "listings": 39
+  },
+  "Pelham Bay": {
+   "latitude": 40.84752,
+   "longitude": -73.83095,
+   "median_price": 89.0,
+   "listings": 17
+  },
+  "Pelham Gardens": {
+   "latitude": 40.86368,
+   "longitude": -73.8429,
+   "median_price": 75.0,
+   "listings": 28
+  },
+  "Port Morris": {
+   "latitude": 40.80822,
+   "longitude": -73.93002,
+   "median_price": 62.5,
+   "listings": 46
+  },
+  "Riverdale": {
+   "latitude": 40.88579,
+   "longitude": -73.91231,
+   "median_price": 150.0,
+   "listings": 11
+  },
+  "Schuylerville": {
+   "latitude": 40.83647,
+   "longitude": -73.83369,
+   "median_price": 65.0,
+   "listings": 13
+  },
+  "Soundview": {
+   "latitude": 40.82739,
+   "longitude": -73.86639,
+   "median_price": 49.0,
+   "listings": 15
+  },
+  "Spuyten Duyvil": {
+   "latitude": 40.88065,
+   "longitude": -73.91743,
+   "median_price": 99.5,
+   "listings": 4
+  },
+  "Throgs Neck": {
+   "latitude": 40.82653,
+   "longitude": -73.82099,
+   "median_price": 74.5,
+   "listings": 24
+  },
+  "Tremont": {
+   "latitude": 40.84546,
+   "longitude": -73.89013,
+   "median_price": 41.0,
+   "listings": 11
+  },
+  "Unionport": {
+   "latitude": 40.82848,
+   "longitude": -73.85203,
+   "median_price": 90.0,
+   "listings": 7
+  },
+  "University Heights": {
+   "latitude": 40.85711,
+   "longitude": -73.90946,
+   "median_price": 55.0,
+   "listings": 21
+  },
+  "Van Nest": {
+   "latitude": 40.8423,
+   "longitude": -73.86818,
+   "median_price": 50.0,
+   "listings": 11
+  },
+  "Wakefield": {
+   "latitude": 40.89378,
+   "longitude": -73.85377,
+   "median_price": 60.0,
+   "listings": 50
+  },
+  "West Farms": {
+   "latitude": 40.84135,
+   "longitude": -73.87846,
+   "median_price": 122.0,
+   "listings": 2
+  },
+  "Westchester Square": {
+   "latitude": 40.83917,
+   "longitude": -73.84742,
+   "median_price": 67.5,
+   "listings": 10
+  },
+  "Williamsbridge": {
+   "latitude": 40.87884,
+   "longitude": -73.86113,
+   "median_price": 64.0,
+   "listings": 40
+  },
+  "Woodlawn": {
+   "latitude": 40.89785,
+   "longitude": -73.86902,
+   "median_price": 68.0,
+   "listings": 11
+  }
+ },
+ "Brooklyn": {
+  "Bath Beach": {
+   "latitude": 40.60444,
+   "longitude": -74.00428,
+   "median_price": 69.0,
+   "listings": 17
+  },
+  "Bay Ridge": {
+   "latitude": 40.6327,
+   "longitude": -74.02626,
+   "median_price": 85.0,
+   "listings": 141
+  },
+  "Bedford-Stuyvesant": {
+   "latitude": 40.68682,
+   "longitude": -73.94153,
+   "median_price": 80.0,
+   "listings": 3714
+  },
+  "Bensonhurst": {
+   "latitude": 40.61203,
+   "longitude": -73.99624,
+   "median_price": 75.0,
+   "listings": 75
+  },
+  "Bergen Beach": {
+   "latitude": 40.62324,
+   "longitude": -73.91016,
+   "median_price": 96.0,
+   "listings": 10
+  },
+  "Boerum Hill": {
+   "latitude": 40.68614,
+   "longitude": -73.98574,
+   "median_price": 150.0,
+   "listings": 177
+  },
+  "Borough Park": {
+   "latitude": 40.63891,
+   "longitude": -73.99729,
+   "median_price": 53.5,
+   "listings": 136
+  },
+  "Brighton Beach": {
+   "latitude": 40.57835,
+   "longitude": -73.9608,
+   "median_price": 85.0,
+   "listings": 75
+  },
+  "Brooklyn Heights": {
+   "latitude": 40.69432,
+   "longitude": -73.99377,
+   "median_price": 150.0,
+   "listings": 154
+  },
+  "Brownsville": {
+   "latitude": 40.66399,
+   "longitude": -73.91457,
+   "median_price": 62.0,
+   "listings": 61
+  },
+  "Bushwick": {
+   "latitude": 40.69792,
+   "longitude": -73.9208,
+   "median_price": 65.0,
+   "listings": 2465
+  },
+  "Canarsie": {
+   "latitude": 40.63895,
+   "longitude": -73.90081,
+   "median_price": 85.0,
+   "listings": 147
+  },
+  "Carroll Gardens": {
+   "latitude": 40.6812,
+   "longitude": -73.99601,
+   "median_price": 150.0,
+   "listings": 233
+  },
+  "Clinton Hill": {
+   "latitude": 40.68723,
+   "longitude": -73.96461,
+   "median_price": 120.0,
+   "listings": 572
+  },
+  "Cobble Hill": {
+   "latitude": 40.68714,
+   "longitude": -73.9956,
+   "median_price": 156.0,
+   "listings": 99
+  },
+  "Columbia St": {
+   "latitude": 40.68473,
+   "longitude": -74.00235,
+   "median_price": 132.5,
+   "listings": 42
+  },
+  "Coney Island": {
+   "latitude": 40.57582,
+   "longitude": -73.98576,
+   "median_price": 100.0,
+   "listings": 17
+  },
+  "Crown Heights": {
+   "latitude": 40.67296,
+   "longitude": -73.94917,
+   "median_price": 85.0,
+   "listings": 1564
+  },
+  "Cypress Hills": {
+   "latitude": 40.68187,
+   "longitude": -73.88285,
+   "median_price": 68.0,
+   "listings": 135
+  },
+  "DUMBO": {
+   "latitude": 40.70316,
+   "longitude": -73.98763,
+   "median_price": 189.0,
+   "listings": 36
+  },
+  "Downtown Brooklyn": {
+   "latitude": 40.69467,
+   "longitude": -73.98444,
+   "median_price": 135.0,
+   "listings": 83
+  },
+  "Dyker Heights": {
+   "latitude": 40.62523,
+   "longitude": -74.0098,
+   "median_price": 82.5,
+   "listings": 12
+  },
+  "East Flatbush": {
+   "latitude": 40.64995,
+   "longitude": -73.94246,
+   "median_price": 75.0,
+   "listings": 500
+  },
+  "East New York": {
+   "latitude": 40.66897,
+   "longitude": -73.8869,
+   "median_price": 75.0,
+   "listings": 218
+  },
+  "Flatbush": {
+   "latitude": 40.64568,
+   "longitude": -73.96113,
+   "median_price": 72.0,
+   "listings": 621
+  },
+  "Flatlands": {
+   "latitude": 40.6261,
+   "longitude": -73.93183,
+   "median_price": 85.0,
+   "listings": 83
+  },
+  "Fort Greene": {
+   "latitude": 40.68914,
+   "longitude": -73.97365,
+   "median_price": 130.0,
+   "listings": 489
+  },
+  "Fort Hamilton": {
+   "latitude": 40.61859,
+   "longitude": -74.0319,
+   "median_price": 90.0,
+   "listings": 55
+  },
+  "Gowanus": {
+   "latitude": 40.67779,
+   "longitude": -73.98917,
+   "median_price": 129.0,
+   "listings": 247
+  },
+  "Gravesend": {
+   "latitude": 40.59596,
+   "longitude": -73.97472,
+   "median_price": 70.0,
+   "listings": 68
+  },
+  "Greenpoint": {
+   "latitude": 40.72714,
+   "longitude": -73.95221,
+   "median_price": 119.0,
+   "listings": 1115
+  },
+  "Kensington": {
+   "latitude": 40.64265,
+   "longitude": -73.97487,
+   "median_price": 70.0,
+   "listings": 175
+  },
+  "Manhattan Beach": {
+   "latitude": 40.57869,
+   "longitude": -73.94674,
+   "median_price": 112.0,
+   "listings": 8
+  },
+  "Midwood": {
+   "latitude": 40.62017,
+   "longitude": -73.96029,
+   "median_price": 75.0,
+   "listings": 109
+  },
+  "Mill Basin": {
+   "latitude": 40.61141,
+   "longitude": -73.91757,
+   "median_price": 167.5,
+   "listings": 4
+  },
+  "Navy Yard": {
+   "latitude": 40.69845,
+   "longitude": -73.97476,
+   "median_price": 150.0,
+   "listings": 14
+  },
+  "Park Slope": {
+   "latitude": 40.67408,
+   "longitude": -73.97871,
+   "median_price": 145.0,
+   "listings": 506
+  },
+  "Prospect Heights": {
+   "latitude": 40.67785,
+   "longitude": -73.96739,
+   "median_price": 124.0,
+   "listings": 357
+  },
+  "Prospect-Lefferts Gardens": {
+   "latitude": 40.65953,
+   "longitude": -73.95732,
+   "median_price": 80.0,
+   "listings": 535
+  },
+  "Red Hook": {
+   "latitude": 40.67748,
+   "longitude": -74.00993,
+   "median_price": 117.0,
+   "listings": 79
+  },
+  "Sea Gate": {
+   "latitude": 40.57774,
+   "longitude": -74.01012,
+   "median_price": 125.0,
+   "listings": 7
+  },
+  "Sheepshead Bay": {
+   "latitude": 40.59667,
+   "longitude": -73.95388,
+   "median_price": 65.0,
+   "listings": 164
+  },
+  "South Slope": {
+   "latitude": 40.66491,
+   "longitude": -73.98578,
+   "median_price": 135.0,
+   "listings": 284
+  },
+  "Sunset Park": {
+   "latitude": 40.65136,
+   "longitude": -74.00257,
+   "median_price": 80.0,
+   "listings": 390
+  },
+  "Vinegar Hill": {
+   "latitude": 40.7015,
+   "longitude": -73.98335,
+   "median_price": 175.0,
+   "listings": 34
+  },
+  "Williamsburg": {
+   "latitude": 40.71257,
+   "longitude": -73.95292,
+   "median_price": 105.0,
+   "listings": 3920
+  },
+  "Windsor Terrace": {
+   "latitude": 40.65494,
+   "longitude": -73.97801,
+   "median_price": 123.0,
+   "listings": 157
+  }
+ },
+ "Manhattan": {
+  "Battery Park City": {
+   "latitude": 40.71012,
+   "longitude": -74.01683,
+   "median_price": 195.0,
+   "listings": 70
+  },
+  "Chelsea": {
+   "latitude": 40.74441,
+   "longitude": -73.99782,
+   "median_price": 199.0,
+   "listings": 1113
+  },
+  "Chinatown": {
+   "latitude": 40.71565,
+   "longitude": -73.99312,
+   "median_price": 129.0,
+   "listings": 368
+  },
+  "Civic Center": {
+   "latitude": 40.71329,
+   "longitude": -74.0045,
+   "median_price": 169.0,
+   "listings": 52
+  },
+  "East Harlem": {
+   "latitude": 40.79583,
+   "longitude": -73.94203,
+   "median_price": 99.0,
+   "listings": 1117
+  },
+  "East Village": {
+   "latitude": 40.72686,
+   "longitude": -73.98389,
+   "median_price": 150.0,
+   "listings": 1853
+  },
+  "Financial District": {
+   "latitude": 40.70688,
+   "longitude": -74.00911,
+   "median_price": 200.0,
+   "listings": 744
+  },
+  "Flatiron District": {
+   "latitude": 40.74099,
+   "longitude": -73.98808,
+   "median_price": 225.0,
+   "listings": 80
+  },
+  "Gramercy": {
+   "latitude": 40.73572,
+   "longitude": -73.98416,
+   "median_price": 165.0,
+   "listings": 338
+  },
+  "Greenwich Village": {
+   "latitude": 40.72987,
+   "longitude": -73.99932,
+   "median_price": 197.5,
+   "listings": 392
+  },
+  "Harlem": {
+   "latitude": 40.81668,
+   "longitude": -73.94787,
+   "median_price": 89.0,
+   "listings": 2658
+  },
+  "Hell's Kitchen": {
+   "latitude": 40.76244,
+   "longitude": -73.99124,
+   "median_price": 168.0,
+   "listings": 1958
+  },
+  "Inwood": {
+   "latitude": 40.86521,
+   "longitude": -73.92572,
+   "median_price": 77.5,
+   "listings": 252
+  },
+  "Kips Bay": {
+   "latitude": 40.7418,
+   "longitude": -73.9797,
+   "median_price": 152.0,
+   "listings": 470
+  },
+  "Little Italy": {
+   "latitude": 40.71894,
+   "longitude": -73.99729,
+   "median_price": 150.0,
+   "listings": 121
+  },
+  "Lower East Side": {
+   "latitude": 40.71922,
+   "longitude": -73.98806,
+   "median_price": 139.0,
+   "listings": 911
+  },
+  "Marble Hill": {
+   "latitude": 40.87579,
+   "longitude": -73.91109,
+   "median_price": 76.5,
+   "listings": 12
+  },
+  "Midtown": {
+   "latitude": 40.75413,
+   "longitude": -73.97422,
+   "median_price": 210.0,
+   "listings": 1545
+  },
+  "Morningside Heights": {
+   "latitude": 40.80738,
+   "longitude": -73.96141,
+   "median_price": 98.5,
+   "listings": 346
+  },
+  "Murray Hill": {
+   "latitude": 40.74775,
+   "longitude": -73.97593,
+   "median_price": 190.0,
+   "listings": 485
+  },
+  "NoHo": {
+   "latitude": 40.72682,
+   "longitude": -73.99301,
+   "median_price": 250.0,
+   "listings": 78
+  },
+  "Nolita": {
+   "latitude": 40.72217,
+   "longitude": -73.99499,
+   "median_price": 179.0,
+   "listings": 253
+  },
+  "Roosevelt Island": {
+   "latitude": 40.76218,
+   "longitude": -73.94899,
+   "median_price": 80.0,
+   "listings": 77
+  },
+  "SoHo": {
+   "latitude": 40.72486,
+   "longitude": -74.00197,
+   "median_price": 199.0,
+   "listings": 358
+  },
+  "Stuyvesant Town": {
+   "latitude": 40.73182,
+   "longitude": -73.97857,
+   "median_price": 115.0,
+   "listings": 37
+  },
+  "Theater District": {
+   "latitude": 40.75997,
+   "longitude": -73.98574,
+   "median_price": 190.0,
+   "listings": 288
+  },
+  "Tribeca": {
+   "latitude": 40.71785,
+   "longitude": -74.00694,
+   "median_price": 295.0,
+   "listings": 177
+  },
+  "Two Bridges": {
+   "latitude": 40.71173,
+   "longitude": -73.99563,
+   "median_price": 109.5,
+   "listings": 72
+  },
+  "Upper East Side": {
+   "latitude": 40.77295,
+   "longitude": -73.95401,
+   "median_price": 149.0,
+   "listings": 1798
+  },
+  "Upper West Side": {
+   "latitude": 40.7886,
+   "longitude": -73.97372,
+   "median_price": 150.0,
+   "listings": 1971
+  },
+  "Washington Heights": {
+   "latitude": 40.84444,
+   "longitude": -73.93911,
+   "median_price": 72.0,
+   "listings": 899
+  },
+  "West Village": {
+   "latitude": 40.73419,
+   "longitude": -74.00393,
+   "median_price": 200.0,
+   "listings": 768
+  }
+ },
+ "Queens": {
+  "Arverne": {
+   "latitude": 40.59098,
+   "longitude": -73.79498,
+   "median_price": 125.0,
+   "listings": 77
+  },
+  "Astoria": {
+   "latitude": 40.76447,
+   "longitude": -73.92019,
+   "median_price": 85.0,
+   "listings": 900
+  },
+  "Bay Terrace": {
+   "latitude": 40.77983,
+   "longitude": -73.78167,
+   "median_price": 141.5,
+   "listings": 6
+  },
+  "Bayside": {
+   "latitude": 40.76039,
+   "longitude": -73.76935,
+   "median_price": 65.0,
+   "listings": 39
+  },
+  "Bayswater": {
+   "latitude": 40.60628,
+   "longitude": -73.76451,
+   "median_price": 70.0,
+   "listings": 17
+  },
+  "Belle Harbor": {
+   "latitude": 40.57573,
+   "longitude": -73.84833,
+   "median_price": 155.0,
+   "listings": 8
+  },
+  "Bellerose": {
+   "latitude": 40.73157,
+   "longitude": -73.72518,
+   "median_price": 85.0,
+   "listings": 14
+  },
+  "Breezy Point": {
+   "latitude": 40.56568,
+   "longitude": -73.86994,
+   "median_price": 195.0,
+   "listings": 3
+  },
+  "Briarwood": {
+   "latitude": 40.70998,
+   "longitude": -73.81468,
+   "median_price": 71.5,
+   "listings": 56
+  },
+  "Cambria Heights": {
+   "latitude": 40.69244,
+   "longitude": -73.73457,
+   "median_price": 60.0,
+   "listings": 26
+  },
+  "College Point": {
+   "latitude": 40.78497,
+   "longitude": -73.84392,
+   "median_price": 60.0,
+   "listings": 19
+  },
+  "Corona": {
+   "latitude": 40.74177,
+   "longitude": -73.86307,
+   "median_price": 40.0,
+   "listings": 64
+  },
+  "Ditmars Steinway": {
+   "latitude": 40.77487,
+   "longitude": -73.91021,
+   "median_price": 79.0,
+   "listings": 309
+  },
+  "Douglaston": {
+   "latitude": 40.75683,
+   "longitude": -73.73371,
+   "median_price": 65.0,
+   "listings": 8
+  },
+  "East Elmhurst": {
+   "latitude": 40.76275,
+   "longitude": -73.87712,
+   "median_price": 60.0,
+   "listings": 185
+  },
+  "Edgemere": {
+   "latitude": 40.59517,
+   "longitude": -73.77339,
+   "median_price": 65.0,
+   "listings": 11
+  },
+  "Elmhurst": {
+   "latitude": 40.74038,
+   "longitude": -73.87776,
+   "median_price": 59.0,
+   "listings": 237
+  },
+  "Far Rockaway": {
+   "latitude": 40.59707,
+   "longitude": -73.75524,
+   "median_price": 63.0,
+   "listings": 29
+  },
+  "Flushing": {
+   "latitude": 40.75612,
+   "longitude": -73.82178,
+   "median_price": 65.0,
+   "listings": 426
+  },
+  "Forest Hills": {
+   "latitude": 40.72005,
+   "longitude": -73.84933,
+   "median_price": 80.0,
+   "listings": 144
+  },
+  "Fresh Meadows": {
+   "latitude": 40.7386,
+   "longitude": -73.79057,
+   "median_price": 72.0,
+   "listings": 32
+  },
+  "Glendale": {
+   "latitude": 40.70087,
+   "longitude": -73.89356,
+   "median_price": 84.0,
+   "listings": 54
+  },
+  "Hollis": {
+   "latitude": 40.71488,
+   "longitude": -73.76722,
+   "median_price": 77.5,
+   "listings": 14
+  },
+  "Holliswood": {
+   "latitude": 40.72373,
+   "longitude": -73.77068,
+   "median_price": 112.5,
+   "listings": 4
+  },
+  "Howard Beach": {
+   "latitude": 40.66182,
+   "longitude": -73.84704,
+   "median_price": 100.0,
+   "listings": 20
+  },
+  "Jackson Heights": {
+   "latitude": 40.75158,
+   "longitude": -73.88289,
+   "median_price": 68.5,
+   "listings": 186
+  },
+  "Jamaica": {
+   "latitude": 40.68462,
+   "longitude": -73.78541,
+   "median_price": 70.0,
+   "listings": 231
+  },
+  "Jamaica Estates": {
+   "latitude": 40.71894,
+   "longitude": -73.78849,
+   "median_price": 135.0,
+   "listings": 19
+  },
+  "Jamaica Hills": {
+   "latitude": 40.71312,
+   "longitude": -73.79774,
+   "median_price": 83.5,
+   "listings": 8
+  },
+  "Kew Gardens": {
+   "latitude": 40.70832,
+   "longitude": -73.82999,
+   "median_price": 67.5,
+   "listings": 32
+  },
+  "Kew Gardens Hills": {
+   "latitude": 40.72463,
+   "longitude": -73.81918,
+   "median_price": 92.5,
+   "listings": 26
+  },
+  "Laurelton": {
+   "latitude": 40.67347,
+   "longitude": -73.74625,
+   "median_price": 75.0,
+   "listings": 18
+  },
+  "Little Neck": {
+   "latitude": 40.76212,
+   "longitude": -73.72956,
+   "median_price": 50.0,
+   "listings": 5
+  },
+  "Long Island City": {
+   "latitude": 40.75262,
+   "longitude": -73.93757,
+   "median_price": 99.0,
+   "listings": 537
+  },
+  "Maspeth": {
+   "latitude": 40.73121,
+   "longitude": -73.89969,
+   "median_price": 65.0,
+   "listings": 110
+  },
+  "Middle Village": {
+   "latitude": 40.71576,
+   "longitude": -73.87627,
+   "median_price": 99.0,
+   "listings": 31
+  },
+  "Neponsit": {
+   "latitude": 40.57043,
+   "longitude": -73.85822,
+   "median_price": 274.0,
+   "listings": 3
+  },
+  "Ozone Park": {
+   "latitude": 40.68223,
+   "longitude": -73.84697,
+   "median_price": 75.0,
+   "listings": 62
+  },
+  "Queens Village": {
+   "latitude": 40.71306,
+   "longitude": -73.7435,
+   "median_price": 75.0,
+   "listings": 60
+  },
+  "Rego Park": {
+   "latitude": 40.7272,
+   "longitude": -73.86062,
+   "median_price": 67.0,
+   "listings": 106
+  },
+  "Richmond Hill": {
+   "latitude": 40.69446,
+   "longitude": -73.82895,
+   "median_price": 65.0,
+   "listings": 94
+  },
+  "Ridgewood": {
+   "latitude": 40.70443,
+   "longitude": -73.90651,
+   "median_price": 60.0,
+   "listings": 423
+  },
+  "Rockaway Beach": {
+   "latitude": 40.58765,
+   "longitude": -73.8137,
+   "median_price": 125.0,
+   "listings": 56
+  },
+  "Rosedale": {
+   "latitude": 40.65792,
+   "longitude": -73.73432,
+   "median_price": 65.0,
+   "listings": 59
+  },
+  "South Ozone Park": {
+   "latitude": 40.67265,
+   "longitude": -73.79678,
+   "median_price": 69.0,
+   "listings": 40
+  },
+  "Springfield Gardens": {
+   "latitude": 40.66509,
+   "longitude": -73.76345,
+   "median_price": 80.0,
+   "listings": 85
+  },
+  "St. Albans": {
+   "latitude": 40.69529,
+   "longitude": -73.76237,
+   "median_price": 61.5,
+   "listings": 76
+  },
+  "Sunnyside": {
+   "latitude": 40.74269,
+   "longitude": -73.9206,
+   "median_price": 75.0,
+   "listings": 363
+  },
+  "Whitestone": {
+   "latitude": 40.78236,
+   "longitude": -73.82005,
+   "median_price": 49.0,
+   "listings": 11
+  },
+  "Woodhaven": {
+   "latitude": 40.69149,
+   "longitude": -73.85983,
+   "median_price": 52.0,
+   "listings": 88
+  },
+  "Woodside": {
+   "latitude": 40.74461,
+   "longitude": -73.90304,
+   "median_price": 60.0,
+   "listings": 235
+  }
+ },
+ "Staten Island": {
+  "Arden Heights": {
+   "latitude": 40.55309,
+   "longitude": -74.17944,
+   "median_price": 72.5,
+   "listings": 4
+  },
+  "Arrochar": {
+   "latitude": 40.59372,
+   "longitude": -74.07205,
+   "median_price": 65.0,
+   "listings": 21
+  },
+  "Bay Terrace, Staten Island": {
+   "latitude": 40.55143,
+   "longitude": -74.1405,
+   "median_price": 102.5,
+   "listings": 2
+  },
+  "Bull's Head": {
+   "latitude": 40.59885,
+   "longitude": -74.16437,
+   "median_price": 45.0,
+   "listings": 6
+  },
+  "Castleton Corners": {
+   "latitude": 40.61713,
+   "longitude": -74.12215,
+   "median_price": 107.5,
+   "listings": 4
+  },
+  "Clifton": {
+   "latitude": 40.61706,
+   "longitude": -74.08513,
+   "median_price": 75.0,
+   "listings": 15
+  },
+  "Concord": {
+   "latitude": 40.6022,
+   "longitude": -74.08688,
+   "median_price": 34.5,
+   "listings": 26
+  },
+  "Dongan Hills": {
+   "latitude": 40.57882,
+   "longitude": -74.09182,
+   "median_price": 70.0,
+   "listings": 7
+  },
+  "Eltingville": {
+   "latitude": 40.54106,
+   "longitude": -74.15389,
+   "median_price": 70.0,
+   "listings": 3
+  },
+  "Emerson Hill": {
+   "latitude": 40.60642,
+   "longitude": -74.12819,
+   "median_price": 78.0,
+   "listings": 5
+  },
+  "Fort Wadsworth": {
+   "latitude": 40.59546,
+   "longitude": -74.06092,
+   "median_price": 800.0,
+   "listings": 1
+  },
+  "Graniteville": {
+   "latitude": 40.62301,
+   "longitude": -74.16558,
+   "median_price": 71.0,
+   "listings": 3
+  },
+  "Grant City": {
+   "latitude": 40.57868,
+   "longitude": -74.10945,
+   "median_price": 66.0,
+   "listings": 6
+  },
+  "Great Kills": {
+   "latitude": 40.54892,
+   "longitude": -74.14261,
+   "median_price": 83.0,
+   "listings": 10
+  },
+  "Grymes Hill": {
+   "latitude": 40.6157,
+   "longitude": -74.09132,
+   "median_price": 125.0,
+   "listings": 7
+  },
+  "Howland Hook": {
+   "latitude": 40.63129,
+   "longitude": -74.17262,
+   "median_price": 100.0,
+   "listings": 2
+  },
+  "Huguenot": {
+   "latitude": 40.53982,
+   "longitude": -74.17258,
+   "median_price": 100.0,
+   "listings": 3
+  },
+  "Lighthouse Hill": {
+   "latitude": 40.5768,
+   "longitude": -74.13456,
+   "median_price": 157.5,
+   "listings": 2
+  },
+  "Mariners Harbor": {
+   "latitude": 40.63355,
+   "longitude": -74.15895,
+   "median_price": 71.5,
+   "listings": 8
+  },
+  "Midland Beach": {
+   "latitude": 40.57457,
+   "longitude": -74.09522,
+   "median_price": 95.0,
+   "listings": 6
+  },
+  "New Brighton": {
+   "latitude": 40.64393,
+   "longitude": -74.0929,
+   "median_price": 55.0,
+   "listings": 5
+  },
+  "New Dorp": {
+   "latitude": 40.57044,
+   "longitude": -74.11747,
+   "median_price": 57.0,
+   "listings": 1
+  },
+  "New Dorp Beach": {
+   "latitude": 40.56506,
+   "longitude": -74.1024,
+   "median_price": 40.0,
+   "listings": 5
+  },
+  "New Springville": {
+   "latitude": 40.5831,
+   "longitude": -74.1576,
+   "median_price": 63.0,
+   "listings": 8
+  },
+  "Oakwood": {
+   "latitude": 40.56033,
+   "longitude": -74.11992,
+   "median_price": 65.0,
+   "listings": 5
+  },
+  "Port Richmond": {
+   "latitude": 40.63408,
+   "longitude": -74.13354,
+   "median_price": 50.0,
+   "listings": 9
+  },
+  "Prince's Bay": {
+   "latitude": 40.52497,
+   "longitude": -74.20618,
+   "median_price": 151.5,
+   "listings": 4
+  },
+  "Randall Manor": {
+   "latitude": 40.63118,
+   "longitude": -74.12512,
+   "median_price": 79.0,
+   "listings": 19
+  },
+  "Richmondtown": {
+   "latitude": 40.57093,
+   "longitude": -74.12429,
+   "median_price": 78.0,
+   "listings": 1
+  },
+  "Rosebank": {
+   "latitude": 40.61353,
+   "longitude": -74.06724,
+   "median_price": 100.0,
+   "listings": 7
+  },
+  "Rossville": {
+   "latitude": 40.5479,
+   "longitude": -74.21017,
+   "median_price": 75.0,
+   "listings": 1
+  },
+  "Shore Acres": {
+   "latitude": 40.60809,
+   "longitude": -74.06679,
+   "median_price": 100.0,
+   "listings": 7
+  },
+  "Silver Lake": {
+   "latitude": 40.6234,
+   "longitude": -74.0965,
+   "median_price": 70.0,
+   "listings": 2
+  },
+  "South Beach": {
+   "latitude": 40.5914,
+   "longitude": -74.0872,
+   "median_price": 67.5,
+   "listings": 8
+  },
+  "St. George": {
+   "latitude": 40.64417,
+   "longitude": -74.0816,
+   "median_price": 96.0,
+   "listings": 48
+  },
+  "Stapleton": {
+   "latitude": 40.63443,
+   "longitude": -74.07789,
+   "median_price": 75.0,
+   "listings": 27
+  },
+  "Todt Hill": {
+   "latitude": 40.60958,
+   "longitude": -74.11178,
+   "median_price": 98.5,
+   "listings": 4
+  },
+  "Tompkinsville": {
+   "latitude": 40.63384,
+   "longitude": -74.08569,
+   "median_price": 62.5,
+   "listings": 42
+  },
+  "Tottenville": {
+   "latitude": 40.50868,
+   "longitude": -74.23986,
+   "median_price": 100.0,
+   "listings": 7
+  },
+  "West Brighton": {
+   "latitude": 40.63222,
+   "longitude": -74.1145,
+   "median_price": 69.5,
+   "listings": 18
+  },
+  "Westerleigh": {
+   "latitude": 40.61389,
+   "longitude": -74.13367,
+   "median_price": 71.5,
+   "listings": 2
+  },
+  "Willowbrook": {
+   "latitude": 40.59886,
+   "longitude": -74.13217,
+   "median_price": 249.0,
+   "listings": 1
+  },
+  "Woodrow": {
+   "latitude": 40.53884,
+   "longitude": -74.19826,
+   "median_price": 700.0,
+   "listings": 1
+  }
+ }
+}
