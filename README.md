@@ -2,6 +2,8 @@
 
 Predicting the `room_type` of a New York City Airbnb listing — **Entire home/apt**, **Private room**, or **Shared room** — from listing attributes such as price, location, availability, and review activity. A model like this is useful as a data-quality check: when the predicted room type strongly disagrees with the listed one, the listing may be mislabelled.
 
+**Live demo:** https://nyc-airbnb-room-type-classifier.streamlit.app/
+
 ## Dataset
 
 [New York City Airbnb Open Data](https://www.kaggle.com/datasets/dgomonov/new-york-city-airbnb-open-data) (Kaggle) — 48,895 listings × 16 columns.
